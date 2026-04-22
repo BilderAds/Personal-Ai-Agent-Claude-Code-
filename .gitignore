@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+.env
+.env.local
+
+# Obsidian (optional — einige Sachen committen, andere nicht)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Documents mit sensiblem Rohmaterial (je nach User-Präferenz)
+# documents/*.pdf

@@ -1,0 +1,23 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#framework",
+      "color": {"a": 1, "rgb": 14701138}
+    },
+    {
+      "query": "tag:#book",
+      "color": {"a": 1, "rgb": 5431001}
+    },
+    {
+      "query": "tag:#youtube",
+      "color": {"a": 1, "rgb": 16711680}
+    }
+  ]
+}
